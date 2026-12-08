@@ -1,6 +1,6 @@
 # Institutional affiliations
 
-Source: [technical report](FrontierDrugBench.pdf), page 54,
+Source: [technical report](FrontierDrugBench.pdf), page 52,
 **Contributions → Affiliations**. The entries below are transcribed verbatim.
 
 1. Lingang Laboratory, Shanghai, China
@@ -14,3 +14,4 @@ Source: [technical report](FrontierDrugBench.pdf), page 54,
 9. The University of Hong Kong, Hong Kong, China
 10. Westlake University, Hangzhou, China
 11. AI DATA, Alibaba Group Holding Limited
+12. Peng Cheng Laboratory, Shenzhen, China

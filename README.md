@@ -6,7 +6,7 @@
 
 <p align="center">
   <sub>
-    Lingang Laboratory AI · Shanghai AI Laboratory · Changping Laboratory<br>
+    Lingang Laboratory AI · Shanghai AI Laboratory · Peng Cheng Laboratory · Changping Laboratory<br>
     Guangzhou Laboratory · Shanghai Jiao Tong University<br>
     Shanghai Jiao Tong University School of Medicine · Fudan University<br>
     Zhongshan Hospital, Fudan University · The University of Hong Kong<br>
@@ -124,7 +124,7 @@ FrontierDrugBench/
                 └── cases/       Multi-case reference answers
 ```
 
-The [technical report](docs/FrontierDrugBench.pdf) was updated on 2026-11-25.
+The [technical report](docs/FrontierDrugBench.pdf) was updated on 2026-12-08.
 Figure provenance and export details are documented in
 [the asset notes](docs/assets/README.md).
 The report's full institutional affiliations are listed in
@@ -241,6 +241,7 @@ removing a task means updating the tree, the index and the counts above together
             Across Drug Discovery and Development},
   author = {{Lingang Laboratory AI} and
             {Shanghai AI Laboratory} and
+            {Peng Cheng Laboratory} and
             {Changping Laboratory} and
             {Guangzhou Laboratory} and
             {Shanghai Jiao Tong University} and
