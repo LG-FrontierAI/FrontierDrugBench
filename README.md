@@ -16,7 +16,7 @@
 
 <sub>An expert-designed benchmark grounded in biological evidence.</sub>
 
-[![Homepage](docs/assets/homepage.svg)](https://oribench.lglab.ac.cn/fdb) &nbsp; [![Technical Report](docs/assets/technical-report.svg)](docs/FrontierDrugBench.pdf) &nbsp; [![Dataset](docs/assets/dataset.svg)](https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench) &nbsp; [![Citation](docs/assets/citation.svg)](#citation)
+[![Homepage](docs/assets/homepage.svg)](https://oribench.lglab.ac.cn/fdb) &nbsp; [![Technical Report](docs/assets/technical-report.svg)](docs/FrontierDrugBench.pdf) &nbsp; [![arXiv v2](docs/assets/arxiv.svg)](https://arxiv.org/pdf/2612.06918v2) &nbsp; [![Dataset](docs/assets/dataset.svg)](https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench) &nbsp; [![Citation](docs/assets/citation.svg)](#citation)
 
 **971** public tasks &nbsp;·&nbsp; **5** biological domains &nbsp;·&nbsp; **42** Live Benchmark tasks
 
@@ -252,6 +252,7 @@ removing a task means updating the tree, the index and the counts above together
             {Westlake University} and
             {Alibaba AI Data}},
   year   = {2026},
+  url    = {https://arxiv.org/pdf/2612.06918v2},
 }
 ```
 

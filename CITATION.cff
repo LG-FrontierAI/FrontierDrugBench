@@ -36,7 +36,7 @@ preferred-citation:
     - name: "Westlake University"
     - name: "Alibaba AI Data"
   year: 2026
-  url: "https://github.com/LG-FrontierAI/FrontierDrugBench/blob/main/docs/FrontierDrugBench.pdf"
+  url: "https://arxiv.org/pdf/2612.06918v2"
 keywords:
   - drug-discovery
   - biomedical
